@@ -18,3 +18,11 @@ export interface IndicadoresMarca {
 	precoPorUnidade: number;
 	custoTotal: number;
 }
+
+export interface MarcaCalculada extends Marca, IndicadoresMarca {}
+
+export interface ResultadoComparacao {
+	marcas: MarcaCalculada[];
+	menorPrecoPorUnidade: number[];
+	menorCustoTotal: number[];
+}

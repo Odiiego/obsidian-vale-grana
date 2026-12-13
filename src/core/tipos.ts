@@ -13,3 +13,8 @@ export interface Produto {
 	selecionado: boolean;
 	marcas: Marca[];
 }
+
+export interface IndicadoresMarca {
+	precoPorUnidade: number;
+	custoTotal: number;
+}

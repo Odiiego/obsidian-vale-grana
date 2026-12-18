@@ -1,9 +1,5 @@
+import { arredondar } from './numeros';
 import type { IndicadoresMarca, Marca } from './tipos';
-
-function arredondar(valor: number, casas: number): number {
-	const fator = 10 ** casas;
-	return Math.round((valor + Number.EPSILON) * fator) / fator;
-}
 
 export function calcularIndicadores(
 	produtoQtd: number,
